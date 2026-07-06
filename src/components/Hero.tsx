@@ -231,10 +231,12 @@ export default function Hero() {
               w-[128px] rounded-2xl
               border border-blue-500/80
               bg-[#06152f]/95
+              mb-8
               px-3 py-4 text-center
               shadow-[0_0_25px_rgba(0,102,255,0.45)]
               backdrop-blur-xl
               lg:absolute
+              lg:mb-0
               lg:right-[1%]
               lg:top-[17%]
               xl:right-[2%]

@@ -44,7 +44,7 @@ export default function AboutUs() {
               Founded in 2014, I FIX PC has grown into a leading provider of IT support and computer repair services. Our team of certified technicians is dedicated to providing high-quality solutions.
             </p>
 
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               {values.map((item, i) => (
                 <div key={i} className="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-100 shadow-sm transition-all duration-300 hover:shadow-md hover:border-slate-200 group">
                   <div className={`w-10 h-10 ${item.bg} ${item.color} rounded-xl flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3`}>
